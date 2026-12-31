@@ -1,0 +1,9 @@
+{
+    "name": "extended-ui",
+    "displayName": "[orange]Extended[gold] UI [sky]tiếng Việt",
+    "author": "wizer",
+    "description": "Thêm bảng thông tin và nút bấm nhanh lên màn hình chơi.\n\nTắt bật từng phần ở Cài đặt -> Cài đặt Extended UI.\n\nVIỆT HÓA, CẢI TIẾN: Nông Duy Tân.\nMod gốc: Extended UI của wizer (Ferlern), giấy phép MIT.\n\nĐóng góp cho bản gốc: RushieWashie, Garen7, 7003Mars (Mars).",
+    "version": "0.84-vi.1",
+    "minGameVersion": "136",
+    "hidden": true
+}
